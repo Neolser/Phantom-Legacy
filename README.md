@@ -2,7 +2,7 @@
 touhou-godot-stg
 由Godot开发的东方同人作品,基于东方世界观构建的故事
 相关同人文学作品登陆在pixiv(https://www.pixiv.net/novel/show.php?id=29942975)
-项目基于他人项目(https://github.com/MinkieYume/touhou-godot-stg-template)改进而来
+项目基于他人项目(https://github.com/MinkieYume/touhou-godot-stg-template)
 同时加入了luastg进行弹幕射击
 在项目中还有东方各作的美术资源，相关出处记不得了
 如有侵权则进行下架
